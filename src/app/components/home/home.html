@@ -1,1 +1,77 @@
-<p>home works!</p>
+
+
+<div class="scene">
+  <div class="dex">
+    <div class="dex-header">
+      <div class="btn-blue"><div class="btn-blue-inner"></div></div>
+      <div class="dots">
+        <div class="dot dot-r"></div>
+        <div class="dot dot-y"></div>
+        <div class="dot dot-g"></div>
+      </div>
+      <div class="header-deco"></div>
+    </div>
+    <div class="divider-dark"></div>
+    <div class="divider-light"></div>
+
+    <div class="dex-screen">
+      <div class="poke-name-row">
+        <span class="poke-name"> {{ pokemonAtual?.name | uppercase }} </span>
+        <span class="poke-id">#{{pokemonAtual?.id}}</span>
+      </div>
+      <hr class="dot-line">
+      <div class="sprite-area">
+        <img [src]="pokemonAtual?.image"
+              [alt]="pokemonAtual?.name">
+      </div>
+      <hr class="dot-line-bot">
+    </div>
+
+    <div class="stats-section">
+      <div class="stats-grid">
+        <div class="stat-row">
+          <span class="stat-label">HP</span>
+          <span class="stat-val">{{ pokemonAtual?.detalhes?.stats[0]?.base_stat }} </span>
+         <div class="stat-bar-bg"><div class="stat-bar bar-hp" [style.width]="(pokemonAtual?.detalhes?.stats[0]?.base_stat / 255 * 100) + '%'"></div></div>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">ATK</span>
+          <span class="stat-val">{{ pokemonAtual?.detalhes?.stats[1]?.base_stat }}</span>
+          <div class="stat-bar-bg"><div class="stat-bar bar-atk" [style.width]="(pokemonAtual?.detalhes?.stats[1]?.base_stat / 255 * 100) + '%'"></div></div>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">DEF</span>
+          <span class="stat-val">{{ pokemonAtual?.detalhes?.stats[2]?.base_stat }}</span>
+          <div class="stat-bar-bg"><div class="stat-bar bar-def" [style.width]="(pokemonAtual?.detalhes?.stats[2]?.base_stat / 255 * 100) + '%'"></div></div>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">Sp.Atk</span>
+          <span class="stat-val">{{ pokemonAtual?.detalhes?.stats[3]?.base_stat }}</span>
+          <div class="stat-bar-bg"><div class="stat-bar bar-spa" [style.width]="(pokemonAtual?.detalhes?.stats[3]?.base_stat / 255 * 100) + '%'"></div></div>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">Sp.Def</span>
+          <span class="stat-val">{{ pokemonAtual?.detalhes?.stats[4]?.base_stat }}</span>
+          <div class="stat-bar-bg"><div class="stat-bar bar-spd-stat" [style.width]="(pokemonAtual?.detalhes?.stats[4]?.base_stat / 255 * 100) + '%'"></div></div>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">Speed</span>
+          <span class="stat-val">{{ pokemonAtual?.detalhes?.stats[5]?.base_stat }} </span>
+          <div class="stat-bar-bg"><div class="stat-bar bar-spe" [style.width]="(pokemonAtual?.detalhes?.stats[5]?.base_stat / 255 * 100) + '%'"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sep-line"></div>
+
+    <div class="dex-screen-bot">
+      <p class="poke-desc"> {{ pokemonAtual?.descricao }} </p>
+    </div>
+
+    <div class="dex-footer">
+      <button class="nav-btn prev" (click)="anteriorPokemon()">&#9664; Anterior</button>
+      <button class="nav-btn next" (click)="proximoPokemon()">Próximo &#9654;</button>
+    </div>
+    <div class="dex-bottom-edge"></div>
+  </div>
+</div>

@@ -1,0 +1,52 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+.scene { display: flex; justify-content: center; padding: 2rem 0; }
+.dex { width: 420px; background: #cc1010; border-radius: 18px; border: 3px solid #111; overflow: hidden; }
+.dex-header { background: #cc1010; padding: 14px 18px 8px 14px; position: relative; height: 90px; }
+.btn-blue { position: absolute; left: 14px; top: 10px; width: 64px; height: 64px; border-radius: 50%; background: #fff; border: 3px solid #111; display: flex; align-items: center; justify-content: center; }
+.btn-blue-inner { width: 50px; height: 50px; border-radius: 50%; background: #3a8ed4; border: 2px solid #1a5a9a; position: relative; overflow: hidden; }
+.btn-blue-inner::after { content: ''; position: absolute; top: 8px; left: 10px; width: 13px; height: 7px; background: rgba(255,255,255,0.55); border-radius: 50%; transform: rotate(-30deg); }
+.dots { position: absolute; left: 90px; top: 22px; display: flex; gap: 8px; }
+.dot { width: 18px; height: 18px; border-radius: 50%; border: 2px solid rgba(0,0,0,0.2); }
+.dot-r { background: #e83030; } .dot-y { background: #e8c030; } .dot-g { background: #30b830; }
+.header-deco { position: absolute; bottom: 14px; left: 90px; right: 14px; height: 2px; background: #900a0a; }
+.header-deco::before { content: ''; position: absolute; right: 0; top: -10px; width: 70px; height: 2px; background: #900a0a; transform: rotate(-28deg); transform-origin: right center; }
+.divider-dark { height: 3px; background: #111; }
+.divider-light { height: 2px; background: #ddd; }
+
+.dex-screen { background: #fff; margin: 8px 12px 0 12px; border-radius: 6px 6px 0 0; border: 2px solid #bbb; border-bottom: none; padding: 16px 18px 14px 18px; }
+.poke-name-row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
+.poke-name { font-family: Arial Black, sans-serif; font-size: 16px; font-weight: 900; color: #111; }
+.poke-id { font-family: Arial, sans-serif; font-size: 13px; color: #555; }
+.dot-line { width: 100%; border: none; border-top: 2.5px dashed #111; margin: 8px 0 16px 0; }
+.dot-line-bot { width: 100%; border: none; border-top: 2.5px dashed #111; margin: 16px 0 0 0; }
+.sprite-area { min-height: 140px; display: flex; align-items: center; justify-content: center; }
+.sprite-area img { max-height: 120px; }
+
+/* STATS */
+.stats-section { background: #fff; margin: 0 12px; border-left: 2px solid #bbb; border-right: 2px solid #bbb; padding: 12px 18px 14px 18px; }
+.stats-grid { display: flex; flex-direction: column; gap: 7px; }
+.stat-row { display: flex; align-items: center; gap: 8px; }
+.stat-label { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; color: #555; width: 32px; flex-shrink: 0; text-transform: uppercase; }
+.stat-val { font-family: Arial Black, sans-serif; font-size: 11px; color: #111; width: 24px; text-align: right; flex-shrink: 0; }
+.stat-bar-bg { flex: 1; height: 7px; background: #e0e0e0; border-radius: 4px; overflow: hidden; }
+.stat-bar { height: 100%; border-radius: 4px; }
+.bar-hp  { background: #e74c3c; }
+.bar-atk { background: #e67e22; }
+.bar-def { background: #f1c40f; }
+.bar-spa { background: #3498db; }
+.bar-spd-stat { background: #9b59b6; }
+.bar-spe { background: #2ecc71; }
+
+/* DESC */
+.dex-screen-bot { background: #fff; margin: 0 12px; border: 2px solid #bbb; border-top: 2px solid #eee; padding: 12px 18px 50px 18px; position: relative; }
+.poke-desc { font-family: Arial, sans-serif; font-size: 12px; color: #222; line-height: 1.65; }
+.dex-screen-bot::before { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 0; border-style: solid; border-width: 0 0 28px 28px; border-color: transparent transparent #cc1010 transparent; }
+
+/* FOOTER */
+.dex-footer { background: #cc1010; margin: 0 12px; border: 2px solid #bbb; border-top: none; border-radius: 0 0 8px 8px; padding: 12px 18px 14px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.nav-btn { flex: 1; padding: 10px 0; border-radius: 8px; border: 2.5px solid #111; background: #fff; font-family: Arial Black, sans-serif; font-size: 13px; font-weight: 900; color: #111; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; }
+.nav-btn:hover { background: #f0f0f0; }
+.nav-btn:active { background: #ddd; }
+.dex-bottom-edge { height: 10px; background: #cc1010; }
+
+.sep-line { height: 1px; background: #e0e0e0; margin: 0 18px; }
